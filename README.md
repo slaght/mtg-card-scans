@@ -29,4 +29,5 @@ Each image is the card only: straightened, cropped to the card edge with the sle
 
 ## Notes
 
+- `artist-proof-back.png` is a blank white card back for the two artist proofs (Ramunap Excavator and Vindicate): `https://raw.githubusercontent.com/slaght/mtg-card-scans/main/artist-proof-back.png`
 - Mulldrifter and Balance were touching the edge of the scanner glass, so a sliver (at most about 11 px) along one long edge wasn't captured; it was filled in from the adjacent strip.
