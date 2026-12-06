@@ -2,7 +2,11 @@
 
 Scans of my signed and altered Magic: The Gathering cards, cropped for use as custom card images on [CubeCobra](https://cubecobra.com), plus basic lands signed by the people who draft my cube.
 
-Each image is the card only: straightened, cropped to the card edge with the sleeve removed, rounded corners made transparent (Time Walk is Collectors' Edition, so its corners stay square), and saved as a lossless PNG at the scanner's native 300 DPI (about 740 × 1034 px).
+Each image is Scryfall's high-resolution scan of the exact printing in my cube, unchanged, with the signature extracted from my own scan and laid on top, so the card matches the stock CubeCobra image apart from the ink. 745 × 1040 px PNG with transparent rounded corners, like Scryfall's.
+
+Time Walk is the exception: it's a full alter, so there's no stock art to sign. That image is my scan (square corners, since it's Collectors' Edition), colour-corrected to match Scryfall's look.
+
+The plain crops of my scans are kept in [`original-scans/`](original-scans).
 
 ## Direct image links
 
@@ -79,4 +83,4 @@ Snow-covered basics (Modern Horizons, MH1 250–254) signed by people who have d
 ## Notes
 
 - `artist-proof-back.png` is a blank white card back for the two artist proofs (Ramunap Excavator and Vindicate): `https://raw.githubusercontent.com/slaght/mtg-card-scans/main/artist-proof-back.png`
-- Mulldrifter and Balance were touching the edge of the scanner glass, so a sliver (at most about 11 px) along one long edge wasn't captured; it was filled in from the adjacent strip.
+- In the original scans, Mulldrifter and Balance were touching the edge of the scanner glass, so a sliver (at most about 11 px) along one long edge wasn't captured and was filled in from the adjacent strip. The current images use Scryfall's art, so they're complete.
