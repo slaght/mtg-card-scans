@@ -4,7 +4,7 @@ Scans of my signed and altered Magic: The Gathering cards, cropped for use as cu
 
 Each image is Scryfall's high-resolution scan of the exact printing in my cube, unchanged, with the signature extracted from my own scan and laid on top, so the card matches the stock CubeCobra image apart from the ink. 745 × 1040 px PNG with transparent rounded corners, like Scryfall's.
 
-Time Walk is the exception: it's a full alter, so there's no stock art to sign. That image is my scan (square corners, since it's Collectors' Edition), colour-corrected to match Scryfall's look.
+Two cards are colour-corrected scans instead. Time Walk is a full alter, so there's no stock art to sign (its corners stay square, since it's Collectors' Edition). Avalanche Riders was signed with a very fine pen that doesn't lift cleanly, so its image is my scan with the colours matched to Scryfall's image of the same printing.
 
 The plain crops of my scans are kept in [`original-scans/`](original-scans).
 
